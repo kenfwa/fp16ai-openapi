@@ -1,0 +1,31 @@
+{
+  "aid": "fp16ai",
+  "name": "WUXIAN AI (fp16ai)",
+  "description": "OpenAI-compatible API for self-hosted abliterated DeepSeek, GLM and Kimi models. ZRD zero retention.",
+  "url": "https://www.fp16ai.com/",
+  "specificationVersion": "0.19",
+  "apis": [
+    {
+      "aid": "fp16ai-chat",
+      "name": "Chat Completions",
+      "description": "OpenAI-compatible /chat/completions endpoint with streaming, tool calling and image input (model-dependent).",
+      "baseURL": "https://www.fp16ai.com/v1",
+      "humanURL": "https://www.fp16ai.com/docs/",
+      "tags": ["ai", "llm", "openai-compatible", "abliterated"],
+      "properties": [
+        {
+          "type": "OpenAPI",
+          "url": "https://raw.githubusercontent.com/kenfwa/fp16ai-openapi/main/openapi.yaml"
+        },
+        {
+          "type": "Documentation",
+          "url": "https://www.fp16ai.com/docs/"
+        },
+        {
+          "type": "Pricing",
+          "url": "https://www.fp16ai.com/pricing.html"
+        }
+      ]
+    }
+  ]
+}
